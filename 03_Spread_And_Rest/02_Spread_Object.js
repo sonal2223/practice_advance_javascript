@@ -1,4 +1,4 @@
-//
+//The spread operator (...) expands the properties of an object into another object.
 
 let person={
     name:"sonal",
